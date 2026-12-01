@@ -42,3 +42,5 @@ htmlcov/
 # Optional: exclude the dataset from Git
 # Uncomment if you do not want to upload the CSV
 # Dataset/*.csv
+
+old/
